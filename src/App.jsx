@@ -42,7 +42,7 @@ function App() {
   const toggleCart = () => setCartOpen((open) => !open)
 
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <div>
         <Navbar
           cartCount={cartItems.reduce((sum, item) => sum + item.quantity, 0)}
